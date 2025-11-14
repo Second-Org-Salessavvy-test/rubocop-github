@@ -1,0 +1,18 @@
+# Example logic configuration
+app:
+  name: add-two-numbers
+  environment: dev
+
+logic:
+  steps:
+    - validate_input
+    - compute_sum
+    - print_result
+
+rules:
+  input_must_be_numbers: true
+  allow_floats: true
+
+cli_examples:
+  - "python add_two_numbers.py --a 10 --b 5"
+  - "python add_two_numbers.py --a 2.5 --b 3.75"
