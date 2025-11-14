@@ -1,32 +1,32 @@
-# Dev Testing Guide
+# 開発テストガイド
 
-This document outlines local development setup and basic testing practices.
+このドキュメントはローカル開発のセットアップと基本的なテスト手法を説明します。
 
-## Prerequisites
-- Python 3.10+
-- pip (package manager)
+## 前提条件
+- Python 3.10以上
+- pip（パッケージマネージャ）
 
-## Setup
+## セットアップ
 ```bash
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt  # if present
+pip install -r requirements.txt  # ある場合
 ```
 
-## Running Locally
+## ローカル実行
 ```bash
 python add_two_numbers.py --a 2 --b 3
 ```
 
-## Quick Checks
-- Lint: `ruff .` or `flake8 .` (if configured)
-- Format: `black .` (if configured)
+## 簡易チェック
+- Lint: `ruff .` または `flake8 .`（設定されている場合）
+- フォーマット: `black .`（設定されている場合）
 
-## Basic Test Strategy
-- Unit tests for pure functions (e.g., add(a, b))
-- Input validation: reject non-numeric values
-- CLI behavior: correct exit codes and messages
+## 基本的なテスト戦略
+- 純粋関数の単体テスト（例: `add(a, b)`）
+- 入力検証: 非数値を拒否する
+- CLIの挙動: 正しい終了コードとメッセージを確認する
 
-## Environment Notes
-- Use `.env` for local overrides (do not commit secrets)
-- Prefer config via YAML/JSON for repeatability
+## 環境に関する注意
+- ローカルの上書きには `.env` を使用（秘密情報はコミットしない）
+- 再現性のため、構成は YAML/JSON の使用を推奨

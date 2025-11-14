@@ -1,28 +1,28 @@
-# Testing Process
+# テストプロセス
 
-A pragmatic testing workflow for this repository.
+このリポジトリにおける実践的なテストワークフローです。
 
-## Test Levels
-- Unit Tests: Fast, isolated function coverage
-- Integration Tests: Validate module interactions, I/O boundaries
-- CI Checks: Lint + unit tests on each push/PR
+## テストレベル
+- 単体テスト: 高速で、関数や小さな単位を孤立して検証
+- 結合テスト: モジュール間の相互作用やI/O境界を検証
+- CIチェック: すべての push/PR で Lint と単体テストを実行
 
-## Workflow
-1. Branch from `main`
-2. Write unit tests alongside code
-3. Ensure lint/format pass locally
-4. Open PR with clear description
-5. CI must be green before merge
+## ワークフロー
+1. `main` からブランチを作成
+2. コードと並行して単体テストを作成
+3. ローカルで Lint/フォーマットを通す
+4. 明確な説明を付けて PR を作成
+5. マージ前に CI をグリーン（成功）にする
 
-## Naming & Commits
-- Branch: `feature/<short-description>` or as requested
-- Commits: Imperative, concise (e.g., "Add CLI for adding two numbers")
+## 命名とコミット
+- ブランチ: `feature/<短い説明>` または要望に応じた命名
+- コミット: 命令形で簡潔に（例: "Add CLI for adding two numbers"）
 
-## Bug Reporting
-- Include steps to reproduce
-- Expected vs actual behavior
-- Logs, environment details, versions
+## バグ報告
+- 再現手順を含める
+- 期待される動作と実際の動作を記述
+- ログ、環境情報、バージョンを添付
 
-## Coverage & Quality
-- Aim for meaningful coverage (not 100% for its own sake)
-- Prioritize correctness, readability, and maintainability
+## カバレッジと品質
+- 意味のあるカバレッジを目指す（数値だけの 100% は目的ではない）
+- 正確性、可読性、保守性を優先
